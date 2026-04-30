@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Geometrizer App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>The Geometrizer App</h1>
+        <p class="description">
+            "This program calculates and displays the circumference and area of a circle using the radius, 
+            applying the formulas C = 2πr and A = πr² with π approximated as 3.142."
+        </p>
+
+        <label>Radius Of A Circle:</label>
+        <input type="number" id="radiusInput" placeholder="Enter Radius">
+
+        <div class="result-box">
+            <p id="circumResult"></p>
+            <p id="areaResult"></p>
+        </div>
+
+        <button onclick="calculate()">Calculate</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

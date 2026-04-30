@@ -1,0 +1,57 @@
+body {
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background-color: #1e1e1e;
+    color: white;
+    width: 450px;
+    height: 450px;
+    border-radius: 50%; /* Circle shape */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    border: 2px solid #444;
+}
+
+h1 { font-size: 24px; margin-bottom: 10px; }
+
+.description {
+    font-size: 12px;
+    font-style: italic;
+    color: #bbb;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+label { display: block; margin-bottom: 8px; font-weight: bold; }
+
+input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #eee;
+    font-weight: bold;
+}
+
+.result-box { margin-bottom: 15px; font-size: 14px; }
+#circumResult, #areaResult { margin: 5px 0; }
